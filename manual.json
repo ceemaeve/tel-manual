@@ -1,14 +1,7 @@
 {
-  "updated": "2026-11-27T22:16:30Z",
+  "updated": "2026-11-29T01:50:55Z",
   "source": "discord",
   "nextShows": [
-    {
-      "name": "NO SHOW, CEEMA ON VACATION",
-      "desc": "No Show, Ceema on Vacation",
-      "at": "2026-11-28T22:00:00.000Z",
-      "endAt": "2026-11-28T23:00:00.000Z",
-      "guests": []
-    },
     {
       "name": "NO SHOW, CEEMA ON VACATION",
       "desc": "No Show, Ceema on Vacation",
@@ -39,6 +32,16 @@
       "endAt": "2026-12-05T22:00:00.000Z",
       "guests": [
         "Sl1mJ1m"
+      ]
+    },
+    {
+      "name": "EXPLORING EVE ONLINE W/ TRAJON THRAX & NO | THIS EVE LIFE EPISODE #64",
+      "desc": "My unique journey through Eve as an Explorer",
+      "at": "2026-12-06T21:00:00.000Z",
+      "endAt": "2026-12-06T22:00:00.000Z",
+      "guests": [
+        "Trajon Thrax",
+        "No"
       ]
     }
   ]
