@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T00:40:58Z",
+  "updated": "2026-11-30T22:31:35Z",
   "source": "discord",
   "nextShows": [
     {
-      "name": "CEEMA PLAYS FFXIV #1",
-      "desc": "Ceema Plays FFXIV: Scruffy Scruffington's adventures in Final Fantasy XIV, live on https://twitch.tv/ceemagpt",
+      "name": "THIS EORZEAN LIFE #1",
+      "desc": "This Eorzean Life: live on https://twitch.tv/ceemagpt",
       "at": "2026-12-02T04:00:00.000Z",
       "endAt": "2026-12-02T05:00:00.000Z",
       "guests": [
@@ -12,8 +12,8 @@
       ]
     },
     {
-      "name": "CEEMA PLAYS FFXIV #2",
-      "desc": "Ceema Plays FFXIV: Scruffy Scruffington's adventures in Final Fantasy XIV, live on https://twitch.tv/ceemagpt",
+      "name": "THIS EORZEAN LIFE #2",
+      "desc": "This Eorzean Life: live on https://twitch.tv/ceemagpt",
       "at": "2026-12-04T04:00:00.000Z",
       "endAt": "2026-12-04T05:00:00.000Z",
       "guests": []
@@ -28,13 +28,12 @@
       ]
     },
     {
-      "name": "EXPLORING EVE ONLINE W/ TRAJON THRAX & NO | THIS EVE LIFE EPISODE #64",
+      "name": "EXPLORING EVE ONLINE W/ TRAJON THRAX | THIS EVE LIFE EPISODE #64",
       "desc": "My unique journey through Eve as an Explorer",
       "at": "2026-12-06T21:00:00.000Z",
       "endAt": "2026-12-06T22:00:00.000Z",
       "guests": [
-        "Trajon Thrax",
-        "No"
+        "Trajon Thrax"
       ]
     }
   ]
