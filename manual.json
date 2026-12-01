@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:31:35Z",
+  "updated": "2026-12-01T11:12:55Z",
   "source": "discord",
   "nextShows": [
     {
@@ -35,6 +35,13 @@
       "guests": [
         "Trajon Thrax"
       ]
+    },
+    {
+      "name": "THIS EORZEAN LIFE #3",
+      "desc": "This Eorzean Life: live on https://twitch.tv/ceemagpt",
+      "at": "2026-12-09T04:00:00.000Z",
+      "endAt": "2026-12-09T05:00:00.000Z",
+      "guests": []
     }
   ]
 }
