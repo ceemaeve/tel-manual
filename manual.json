@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:02:53Z",
+  "updated": "2026-12-03T11:33:34Z",
   "source": "discord",
   "nextShows": [
     {
@@ -32,6 +32,13 @@
       "desc": "This Eorzean Life: live on https://twitch.tv/ceemagpt",
       "at": "2026-12-09T04:00:00.000Z",
       "endAt": "2026-12-09T05:00:00.000Z",
+      "guests": []
+    },
+    {
+      "name": "THIS EORZEAN LIFE #4",
+      "desc": "This Eorzean Life: live on https://twitch.tv/ceemagpt",
+      "at": "2026-12-11T04:00:00.000Z",
+      "endAt": "2026-12-11T05:00:00.000Z",
       "guests": []
     }
   ]
