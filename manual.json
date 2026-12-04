@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-04T07:24:25Z",
+  "updated": "2026-12-04T23:18:56Z",
   "source": "discord",
   "nextShows": [
-    {
-      "name": "BROKEN LP IS WRONG TWICE A DAY W/ SL1MJ1M | THIS EVE LIFE EPISODE #63",
-      "desc": "Sl1mJ1m joins me to share the secrets of being a successful solo PVPer in a world with more broken LP's than John Cusack in High Fidelity",
-      "at": "2026-12-05T21:00:00.000Z",
-      "endAt": "2026-12-05T22:00:00.000Z",
-      "guests": [
-        "Sl1mJ1m"
-      ]
-    },
     {
       "name": "EXPLORING EVE ONLINE W/ TRAJON THRAX | THIS EVE LIFE EPISODE #64",
       "desc": "My unique journey through Eve as an Explorer",
@@ -33,6 +24,16 @@
       "at": "2026-12-11T04:00:00.000Z",
       "endAt": "2026-12-11T05:00:00.000Z",
       "guests": []
+    },
+    {
+      "name": "GOONIVERSITY: GOONSWARM'S NEW PLAYER SIG | EVE ONLINE | THIS EVE LIFE EPISODE #65",
+      "desc": "Aoife Aldent and FarosWarrior join me to discuss Goonswarms Gooniversity, a place of learning and education on how to be anything you've …",
+      "at": "2026-12-12T19:00:00.000Z",
+      "endAt": "2026-12-12T23:00:00.000Z",
+      "guests": [
+        "Aoife Aldent",
+        "FarosWarrior"
+      ]
     }
   ]
 }
