@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:18:56Z",
+  "updated": "2026-12-05T21:42:14Z",
   "source": "discord",
   "nextShows": [
     {
@@ -33,6 +33,15 @@
       "guests": [
         "Aoife Aldent",
         "FarosWarrior"
+      ]
+    },
+    {
+      "name": "INTERVIEW W/ KSHAL AIDERON: NEW PLAYER EXPERIENCE AND HANDOFF | THIS EVE LIFE EPISODE #66",
+      "desc": "Kshal, CSM member joins me on the show to talk New Player Experience, how to improve it.",
+      "at": "2026-12-13T21:00:00.000Z",
+      "endAt": "2026-12-13T22:00:00.000Z",
+      "guests": [
+        "Kshal Aideron"
       ]
     }
   ]
